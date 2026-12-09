@@ -12,3 +12,40 @@
   .footer-brand .brand-logo { width: 190px; }
 }
 .brand-logo { background: #101611; padding: 5px 8px; border-radius: 2px; }
+
+/* Ajuste de encabezado: logo integrado y mayor presencia visual */
+.header {
+  height: 92px;
+  background: #101611;
+  border-bottom: 1px solid rgba(255,255,255,.10);
+}
+.brand { flex: 0 0 auto; }
+.brand-logo {
+  width: 248px;
+  max-height: 66px;
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+  object-fit: contain;
+}
+.nav { color: #e8eee5; }
+.nav a:hover, .text-link:hover { color: #c6f36b; }
+.nav-cta {
+  background: #c6f36b;
+  color: #172019;
+  padding: 14px 19px;
+}
+.nav-cta:hover { background: #d8ff8a; color: #172019; }
+.cart-button { color: #f4f5f0; }
+.cart-button b { color: #172019; }
+.mobile-menu { color: #f4f5f0; }
+@media (max-width: 680px) {
+  .header { height: 78px; }
+  .brand-logo { width: 205px; max-height: 56px; }
+  .nav { top: 78px; background: #101611; color: #e8eee5; }
+  .nav-cta { color: #172019; }
+  .footer-brand .brand-logo { width: 220px; }
+}
+@media (max-width: 390px) {
+  .brand-logo { width: 178px; }
+}
