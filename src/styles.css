@@ -49,3 +49,79 @@
 @media (max-width: 390px) {
   .brand-logo { width: 178px; }
 }
+
+
+/* FUSION3D v4 — hero layout and image reliability */
+.hero {
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  column-gap: clamp(28px, 4vw, 76px);
+}
+.hero-copy, .hero-visual { min-width: 0; }
+.hero-visual {
+  height: 510px;
+  isolation: isolate;
+}
+.hero-image {
+  width: min(82%, 650px);
+  height: min(410px, 82%);
+  transform: none;
+  z-index: 1;
+  background: #18231c;
+}
+.hero-image img {
+  object-fit: cover;
+  object-position: center;
+}
+.image-shade { z-index: 1; }
+.visual-label { z-index: 2; max-width: calc(100% - 48px); }
+.hero-orbit { z-index: 0; pointer-events: none; }
+.floating-card {
+  left: auto;
+  right: 0;
+  bottom: 12px;
+  z-index: 4;
+  width: min(285px, 62%);
+  min-width: 0;
+}
+.hero-stamp { z-index: 3; }
+.hero-bottom { z-index: 2; }
+
+@media (max-width: 900px) and (min-width: 681px) {
+  .hero { column-gap: 24px; }
+  .hero-visual { height: 430px; }
+  .hero-image { height: 340px; width: 84%; }
+  .floating-card { width: min(260px, 72%); bottom: 5px; }
+  .hero-orbit { width: 390px; height: 390px; }
+  .orbit-two { width: 450px; height: 450px; }
+}
+
+@media (max-width: 680px) {
+  .hero { gap: 0; }
+  .hero-visual {
+    height: 390px;
+    margin-top: 34px;
+    overflow: visible;
+  }
+  .hero-image {
+    width: 86%;
+    height: 305px;
+    transform: none;
+  }
+  .visual-label { left: 18px; bottom: 18px; }
+  .visual-label b { font-size: 21px; }
+  .floating-card {
+    right: 0;
+    left: auto;
+    bottom: 0;
+    width: min(255px, 78%);
+    padding: 11px 12px;
+  }
+  .hero-stamp { right: 1%; top: 1%; }
+  .hero-orbit { width: 330px; height: 330px; }
+  .orbit-two { width: 370px; height: 370px; }
+}
+@media (max-width: 390px) {
+  .hero-visual { height: 350px; }
+  .hero-image { height: 275px; }
+  .floating-card { width: 82%; }
+}
